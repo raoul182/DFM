@@ -1,29 +1,38 @@
 # DFM – Doublage Français Maximisé 🎙️
 
-Salut les copains !
+Salut les copains ! 😄
 
-J'ai bricolé ce petit addon pour **WoW Forever** histoire de profiter d'un maximum de quêtes doublées en français, sans entendre deux voix parler en même temps.
+J'ai bricolé **DFM** pour **World of Warcraft Forever** : le but, c'est d'avoir un maximum de quêtes doublées en français, sans que plusieurs addons se mettent à parler en même temps.
 
-## Ça fait quoi ?
+## Avant d'installer DFM : passage par CurseForge !
 
-- **SpokenFrench en priorité** quand une voix est disponible.
-- **VoiceOver FR en complément** pour les quêtes que SpokenFrench ne couvre pas.
-- Évite les lectures automatiques en double de WowTTS.
-- Peut afficher **d'où vient la voix** directement dans Dialogue UI.
+**Il faut d'abord installer les deux addons de doublage sur CurseForge :**
 
-## Pour l'installer
+- **SpokenFR / SpokenFrench** (avec Spoken et ses modules de quêtes en français).
+- **VoiceOver FR** (avec les fichiers de voix françaises nécessaires, notamment WowTTS_Forever).
 
-1. Installez d'abord **Spoken**, **Spoken_Quests** (avec les voix françaises) et **WowTTS_Forever**.
-2. Décompressez `DFM_v1.0.0.zip` dans le dossier `World of Warcraft/_forever_/Interface/AddOns/`.
-3. Vérifiez que vous avez bien un dossier `AddOns/DFM/` avec `DFM.toc` dedans.
-4. Lancez le jeu et vérifiez que DFM est activé dans la liste des addons.
+**DFM ne remplace pas ces addons et ne contient pas leurs fichiers audio.** Il sert à les faire fonctionner ensemble : SpokenFrench est prioritaire, puis VoiceOver FR prend le relais lorsqu'une voix manque.
 
-**Dialogue UI** est facultatif, mais conseillé si vous voulez voir l'indicateur de provenance des voix.
+## Et Dialogue UI ?
 
-Tapez **`/dfm`** en jeu pour ouvrir les options et activer l'indicateur. L'ancienne commande `/psvo` marche aussi.
+**DFM est compatible avec Dialogue UI, et je vous le recommande !** 😊
 
-## Petit détail
+Ce n'est pas obligatoire pour utiliser DFM, mais ça rend les dialogues et les quêtes bien plus agréables à suivre. DFM peut aussi y afficher la provenance de la voix utilisée (SpokenFrench ou VoiceOver FR), si vous activez cette option.
 
-DFM ne contient **aucun fichier audio** : il fait simplement le lien entre les addons de doublage. Il faut donc installer les voix à part.
+## Installer DFM
 
-C'est notre petite version **1.0.0**, testée en jeu. Si vous trouvez un bug ou si vous avez une idée, dites-le-moi ! 😄
+1. Installez d'abord **SpokenFR / SpokenFrench** et **VoiceOver FR** depuis **CurseForge**, avec leurs dépendances et leurs packs de voix françaises.
+2. Je vous conseille aussi d'installer **Dialogue UI** depuis CurseForge.
+3. Téléchargez l'archive **DFM_v1.0.0.zip** et décompressez-la dans `World of Warcraft/_forever_/Interface/AddOns/`.
+4. Vérifiez que vous avez bien `AddOns/DFM/DFM.toc`, puis activez DFM dans la liste des addons au lancement du jeu.
+
+En jeu, tapez **`/dfm`** pour ouvrir les options. Il y a aussi un petit bouton sur la minicarte. La commande `/psvo` fonctionne également.
+
+## En gros, ça fait quoi ?
+
+- Priorité aux voix de **SpokenFrench**.
+- **VoiceOver FR** complète les quêtes qui n'ont pas de voix SpokenFrench.
+- Évite les doublons de lecture automatique avec WowTTS.
+- Affiche en option la **source de la voix** dans Dialogue UI.
+
+C'est notre petite **v1.0.0**, testée en jeu. Si vous tombez sur un bug ou avez une idée, dites-le-moi ! 🍻
