@@ -1,5 +1,5 @@
 ## Interface: 100000, 11509, 20506, 16001
-## Title: DFM - Doublage Francais Maximise
+## Title: DFM
 ## Notes: Integration des doublages francais SpokenFrench et VoiceOver FR.
 ## Version: 1.0.0
 ## Dependencies: WowTTS_Forever, Spoken, Spoken_Quests
