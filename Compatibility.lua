@@ -40,6 +40,11 @@ diagnostic:SetScript("OnEvent", function()
         return
     end
 
+    if not _G.DFMFallbackReady then
+        print("|cffff9900DFM|r : secours indisponible, WowTTS conserve.")
+        return
+    end
+
     local frame, nombre = TrouverWowTTS()
 
     if frame then

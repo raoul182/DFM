@@ -23,7 +23,7 @@ Ce n'est pas obligatoire pour utiliser DFM, mais ça rend les dialogues et les q
 
 1. Installez d'abord **SpokenFR / SpokenFrench** et **VoiceOver FR** depuis **CurseForge**, avec leurs dépendances et leurs packs de voix françaises.
 2. Je vous conseille aussi d'installer **Dialogue UI** depuis CurseForge.
-3. Téléchargez l'archive **DFM_v1.0.0.zip** et décompressez-la dans `World of Warcraft/_forever_/Interface/AddOns/`.
+3. Téléchargez l'archive **DFM_v1.0.1.zip** et décompressez-la dans `World of Warcraft/_forever_/Interface/AddOns/`.
 4. Vérifiez que vous avez bien `AddOns/DFM/DFM.toc`, puis activez DFM dans la liste des addons au lancement du jeu.
 
 En jeu, tapez **`/dfm`** pour ouvrir les options. Il y a aussi un petit bouton sur la minicarte. La commande `/psvo` fonctionne également.
@@ -35,4 +35,12 @@ En jeu, tapez **`/dfm`** pour ouvrir les options. Il y a aussi un petit bouton s
 - Évite les doublons de lecture automatique avec WowTTS.
 - Affiche en option la **source de la voix** dans Dialogue UI.
 
-C'est notre petite **v1.0.0**, testée en jeu. Si vous tombez sur un bug ou avez une idée, dites-le-moi ! 🍻
+La **v1.0.1** est une préversion en attente de validation en jeu. Si vous tombez sur un bug ou avez une idée, dites-le-moi ! 🍻
+
+
+## Nouveautés de la version 1.0.1
+
+- Priorité à la résolution native des voix SpokenFrench.
+- Nouveau mécanisme de secours VoiceOver FR.
+- Conservation des lectures automatiques WowTTS si le mécanisme de secours ne peut pas être initialisé.
+- Préversion : validation en jeu encore nécessaire.
